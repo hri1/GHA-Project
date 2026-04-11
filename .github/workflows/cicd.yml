@@ -1,7 +1,7 @@
 name: Build-Push-Deploy #Name of the workflow
 on:
-    push:
-        branch: [ "master" ]
+ push:
+    branch: [ "master" ]
 
 jobs:
     build_push_deploy:
